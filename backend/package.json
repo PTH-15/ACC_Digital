@@ -1,0 +1,20 @@
+{
+ "name": "acc-digital",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "wrangler dev",
+  "db:local": "wrangler d1 execute acc-db --local --file=schema.sql",
+  "db:remote": "wrangler d1 execute acc-db --remote --file=schema.sql",
+  "deploy": "wrangler deploy",
+  "db:reset": "node -e \"require('fs').rmSync('.wrangler',{recursive:true,force:true})\" && npm run db:local",
+  "db:migrate": "wrangler d1 execute acc-db --local --file=migrations/001-allow-class-7.sql",
+  "db:migrate:remote": "wrangler d1 execute acc-db --remote --file=migrations/001-allow-class-7.sql"
+ },
+ "dependencies": {
+  "@clerk/backend": "^3.39.0"
+ },
+ "devDependencies": {
+  "wrangler": "^4.0.0"
+ }
+}

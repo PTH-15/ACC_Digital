@@ -1,0 +1,7 @@
+# Local settings, used only by `npm run dev`. Never uploaded when you deploy.
+# Fake login for testing without Clerk (remove this line to test the real Clerk login locally):
+DEV_AUTH="true"
+# For real login locally, delete DEV_AUTH above and fill these:
+# CLERK_PUBLISHABLE_KEY="pk_test_..."
+# CLERK_SECRET_KEY="sk_test_..."
+# ADMIN_USER_IDS="user_..."
