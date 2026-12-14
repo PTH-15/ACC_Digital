@@ -1,9 +1,15 @@
 # ACC Digital
 
     acc/
-      frontend/   the website (index.html). Edit this for design and screens.
-      backend/    the server: src/worker.js (API + security), schema.sql (database tables),
-                  wrangler.jsonc (settings), .dev.vars (local secrets)
+      frontend/
+        index.html   the page skeleton (header and an empty area)
+        style.css    all colours, layout and phone/desktop sizing
+        app.js       all screens: login, admin, student, parent, receipt
+      backend/
+        src/worker.js   the server: login check, roles, all /api routes
+        schema.sql      database tables
+        wrangler.jsonc  settings (database id, Clerk public key, admin ids)
+        .dev.vars       local secrets (never uploaded when you deploy)
 
 ## How login works
 1. First time: sign up, then enter your code once. Students use the student code, parents the parent code.
